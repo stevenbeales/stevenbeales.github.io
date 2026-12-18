@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stevenbeales.github.io/sitemap-index.xml
